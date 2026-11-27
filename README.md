@@ -20,22 +20,17 @@ Flujo completo de una pieza automotriz de fibra de carbono, del diseño a la fab
 ![Molde](images/02_molde.png)
 ![Plantilla](images/03_plantilla.png)
 
-### Precio unitario estimado por pieza (ejemplo)
-Estructura: costo directo + indirectos + utilidad. **Todas las tarifas son supuestos ilustrativos**, no cotizaciones.
+### Precio unitario estimado por pieza
+Calculado con la plantilla de [costeo-manufactura](../costeo-manufactura) (fórmulas visibles, supuestos ilustrativos):
 
-| Concepto | Cálculo | MXN |
-|---|---|---:|
-| Molde amortizado | (tooling board 0.059 m³ × $45,000 + CNC 5.5 h × $600 + acabado 6 h × $120) ÷ 50 piezas | 134 |
-| Tela de carbono 200 g/m² | ≈ 1.3 m² × 1.3 desperdicio × $700/m² | 1,190 |
-| Resina epóxica | 0.25 kg × $500/kg | 125 |
-| Consumibles de vacío | bolsa, peel ply, malla, sellador | 250 |
-| Mano de obra (con FSR) | laminado, curado, recorte y acabado 4 h × $120/h | 480 |
-| **Costo directo** | | **2,179** |
-| Indirectos 15 % | | 327 |
-| Utilidad 15 % | | 376 |
-| **Precio unitario** | | **≈ 2,882** |
-
-Sensibilidad: el molde pesa poco por pieza a partir de ~20 piezas; el costo lo dominan la tela y la mano de obra.
+| Concepto | MXN |
+|---|---:|
+| Materiales (tela, resina, consumibles de vacío) | 1,558 |
+| Mano de obra con FSR + herramienta menor | 366 |
+| Molde amortizado en 50 piezas (tooling board + 5.5 h CNC) | 86 |
+| **Costo directo** | **2,010** |
+| Indirectos, financiamiento y utilidad | 701 |
+| **Precio unitario (sin IVA)** | **≈ 2,711** |
 
 ### Contenido
 | Carpeta | Qué hay |
@@ -55,6 +50,6 @@ Sensibilidad: el molde pesa poco por pieza a partir de ~20 piezas; el costo lo d
 End-to-end workflow for an automotive carbon fiber part, designed in Fusion 360:
 surface modeling → 2 mm laminate part → female mold in tooling board → 3-axis CAM
 (pocket roughing 12 mm flat + parallel finishing 6 mm ball, ≈ 5.5 h) → CNC-cut trim fixture
-(base + 7 ribs) → unit cost estimate (≈ 2,900 MXN per part with illustrative rates).
+(base + 7 ribs) → unit cost estimate (≈ 2,711 MXN per part, illustrative rates).
 
 **Autor / Author:** Marco Rodríguez · Ensenada, B.C., México
