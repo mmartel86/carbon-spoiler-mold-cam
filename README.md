@@ -21,7 +21,7 @@ Flujo completo de una pieza automotriz de fibra de carbono, del diseño a la fab
 ![Plantilla](images/03_plantilla.png)
 
 ### Precio unitario estimado por pieza
-Calculado con la plantilla de [costeo-manufactura](../costeo-manufactura) (fórmulas visibles, supuestos ilustrativos):
+Calculado con la plantilla de [costeo-manufactura](https://github.com/mmartel86/costeo-manufactura) (fórmulas visibles, supuestos ilustrativos):
 
 | Concepto | MXN |
 |---|---:|
