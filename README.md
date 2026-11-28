@@ -1,4 +1,4 @@
-# Spoiler de fibra de carbono: pieza, molde, CAM y plantilla · Carbon fiber spoiler: part, mold, CAM & trim fixture
+# Spoiler de fibra de carbono: pieza, molde y plantilla · Carbon fiber spoiler: part, mold & trim fixture
 
 [Español](#español) · [English](#english)
 
@@ -13,7 +13,7 @@ Flujo completo de una pieza automotriz de fibra de carbono, del diseño a la fab
 | 1. Superficie | Spoiler de cajuela de 1200 mm, loft por 5 secciones con barrido en planta y corona de tapa |
 | 2. Pieza | Laminado de 2 mm (≈ 470 g), superficie A definida |
 | 3. Molde hembra | Bloque de tooling board 1280 × 260 × 177 mm, ceja de 60 mm para bolsa de vacío |
-| 4. CAM | Desbaste por bolsillo (fresa plana 12 mm, ≈ 54 min) + acabado paralelo (bola 6 mm, paso 0.4 mm, ≈ 278 min). **Total ≈ 5.5 h** |
+| 4. Estimación de maquinado | Ejercicio básico de CAM en Fusion 360 para estimar el tiempo de CNC del molde: desbaste por bolsillo (fresa plana 12 mm, ≈ 54 min) + acabado paralelo (bola 6 mm, paso 0.4 mm, ≈ 278 min). **Total ≈ 5.5 h** |
 | 5. Plantilla de recorte | Base + 7 costillas de placa 1/4" que copian la superficie A, listas para corte CNC (`dxf_plantilla/`) |
 | 6. Costo | Precio unitario estimado por pieza (abajo) |
 
@@ -41,14 +41,14 @@ Calculado con la plantilla de [costeo-manufactura](https://github.com/mmartel86/
 
 ### Pendiente
 - Simulación del toolpath y postprocesado a G-code.
-- Versión del CAM en SolidCAM.
+- Profundizar en CAM (simulación, postprocesado, SolidCAM).
 
 ---
 
 ## English
 
 End-to-end workflow for an automotive carbon fiber part, designed in Fusion 360:
-surface modeling → 2 mm laminate part → female mold in tooling board → 3-axis CAM
+surface modeling → 2 mm laminate part → female mold in tooling board → basic Fusion 360 CAM to estimate mold machining time
 (pocket roughing 12 mm flat + parallel finishing 6 mm ball, ≈ 5.5 h) → CNC-cut trim fixture
 (base + 7 ribs) → unit cost estimate (≈ 2,711 MXN per part, illustrative rates).
 
